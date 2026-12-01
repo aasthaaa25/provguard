@@ -4,6 +4,8 @@ ProvGuard is a Java 21 runtime monitoring and research prototype. A Byte Buddy a
 
 The primary research reference is Feng et al., *Anomaly Detection Using Call Stack Information*, IEEE Symposium on Security and Privacy, 2003. Their detector extracts abstract paths from native return addresses. ProvGuard records JVM frames and evaluates the contribution of stack features in a controlled Java benchmark. [Paper](https://conferences.computer.org/sp/pdfs/sp/2003/03_02_02.pdf)
 
+See how the JVM agent, browser dashboard, offline audit, and JavaFX reviewer connect in the [system architecture diagram](docs/architecture.md).
+
 ## JavaFX case review
 
 ```text
